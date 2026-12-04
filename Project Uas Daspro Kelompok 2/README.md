@@ -29,7 +29,7 @@ Nilai akhir dihitung berdasarkan bobot:
 ## Struktur File (Modularisasi)
 
 ```
-📁 tes uas/
+📁 Project Uas Daspro Kelompok 2/
 ├── config.py         # Konstanta, variabel global, skala nilai, dan data awal mahasiswa
 ├── utils.py          # Fungsi tampilan (garis, judul, jeda), manipulasi string, dan validasi input
 ├── perhitungan.py    # Fungsi perhitungan nilai akhir, grade, pembuatan data mahasiswa
