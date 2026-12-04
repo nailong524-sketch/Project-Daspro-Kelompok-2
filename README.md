@@ -47,7 +47,7 @@ Nilai akhir dihitung berdasarkan bobot:
 2. Buka terminal / command prompt.
 3. Navigasi ke folder proyek:
    ```
-   cd "d:\tes uas"
+   cd "d:\Project Uas Daspro Kelompok 2"
    ```
 4. Jalankan program:
    ```
