@@ -9,18 +9,18 @@
 # ---------------------------------------------------------------
 # 1. VARIABEL & TIPE DATA (variabel global / konstanta)
 # ---------------------------------------------------------------
-KELAS = "KOM B2"                 # str
-SKS_DEFAULT = 3                  # int
-BOBOT_TUGAS = 0.30               # float
-BOBOT_UTS = 0.35                 # float
-BOBOT_UAS = 0.35                 # float
-NILAI_MAKS = 100                 # int
-aplikasi_aktif = True            # bool
+KELAS = "KOM B2"                 
+SKS_DEFAULT = 3                  
+BOBOT_TUGAS = 0.30               
+BOBOT_UTS = 0.35                 
+BOBOT_UAS = 0.35                 
+NILAI_MAKS = 100                 
+aplikasi_aktif = True            
 
-# Variabel global yang diubah di dalam fungsi (pakai kata kunci `global`)
+# Variabel global yang diubah di dalam fungsi 
 jumlah_perubahan = 0
 
-# TUPLE: skala penilaian (batas minimal, grade, bobot mutu) -> tidak boleh berubah
+# TUPLE: skala penilaian (batas minimal, grade, bobot mutu) 
 SKALA_NILAI = (
     (85, "A", 4.0),
     (75, "B+", 3.5),
@@ -55,8 +55,8 @@ DATA_AWAL = (
     ("261712090", "M. Fazar Rezky Syah Herman", 73, 70, 70),
 )
 
-# LIST: tempat menyimpan semua mahasiswa (tiap mahasiswa berupa DICTIONARY)
+# LIST
 daftar_mhs = []
 
-# SET: menyimpan NIM unik supaya tidak ada NIM ganda
+# SET
 set_nim = set()
