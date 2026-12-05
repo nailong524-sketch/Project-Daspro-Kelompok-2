@@ -13,7 +13,7 @@ Nilai akhir dihitung berdasarkan bobot:
 - **UTS**: 35%
 - **UAS**: 35%
 
-## Fitur-Fitur
+## Fitur Yang Tersedia
 
 1. **Tampilkan Semua Data Nilai** — Menampilkan seluruh data mahasiswa dalam format tabel lengkap (NIM, Nama, Nilai Tugas/UTS/UAS, Nilai Akhir, Grade, Status, Mutu, dan IPK).
 2. **Cari Mahasiswa** — Pencarian berdasarkan nama atau NIM dengan informasi tambahan seperti inisial, angkatan, dan nomor urut.
