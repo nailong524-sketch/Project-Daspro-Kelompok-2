@@ -39,7 +39,7 @@ def tampil_menu():
 
 def main():
     muat_data_awal()
-    # Dictionary pemetaan pilihan menu -> fungsi
+    
     aksi = {
         "1": menu_tampil_semua,
         "2": menu_cari,

@@ -28,9 +28,9 @@ def jeda():
 # ---------------------------------------------------------------
 def info_nim(nim):
     """Slicing & indexing pada string NIM."""
-    angkatan = "20" + nim[0:2]          # slicing  -> 2026
-    nomor_urut = nim[-3:]               # slicing negatif -> 069
-    digit_awal = nim[0]                 # indexing
+    angkatan = "20" + nim[0:2]         
+    nomor_urut = nim[-3:]               
+    digit_awal = nim[0]                
     return angkatan, nomor_urut, digit_awal
 
 

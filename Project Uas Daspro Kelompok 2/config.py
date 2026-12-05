@@ -17,7 +17,7 @@ BOBOT_UAS = 0.35
 NILAI_MAKS = 100                 
 aplikasi_aktif = True            
 
-# Variabel global yang diubah di dalam fungsi 
+# Variabel 
 jumlah_perubahan = 0
 
 # TUPLE: skala penilaian (batas minimal, grade, bobot mutu) 

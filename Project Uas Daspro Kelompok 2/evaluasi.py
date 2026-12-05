@@ -38,7 +38,7 @@ def evaluasi_mahasiswa(m):
     else:
         tren = "Stabil"
 
-    # Nested if untuk rekomendasi
+    
     if m["status"] == "LULUS":
         if m["nilai_akhir"] >= 85:
             saran = "Pertahankan prestasi, ikut asistensi / lomba akademik."

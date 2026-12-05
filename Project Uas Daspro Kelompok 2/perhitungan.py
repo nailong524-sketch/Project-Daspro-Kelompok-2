@@ -15,8 +15,8 @@ def hitung_nilai_akhir(tugas, uts, uas):
 
 def tentukan_grade(nilai_akhir):
     """Mengembalikan (grade, bobot mutu). Return lebih dari satu nilai."""
-    for batas, grade, bobot in SKALA_NILAI:      # loop for + unpacking tuple
-        if nilai_akhir >= batas:                 # operator relasional
+    for batas, grade, bobot in SKALA_NILAI:     
+        if nilai_akhir >= batas:                 
             return grade, bobot
     return "E", 0.0
 
@@ -39,7 +39,7 @@ def buat_mahasiswa(nim, nama, tugas, uts, uas, sks=SKS_DEFAULT):
         "sks": sks,
         "bobot": bobot,
         "mutu": mutu,
-        "ipk": mutu / sks,        # IPK = total mutu / total SKS
+        "ipk": mutu / sks,       
     }
 
 

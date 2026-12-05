@@ -75,14 +75,14 @@ def menu_statistik():
 def menu_distribusi():
     # """Distribusi grade dengan grafik batang teks (NESTED LOOP)."""
     judul("Distribusi Grade")
-    grade_ada = {m["grade"] for m in daftar_mhs}          # SET comprehension
-    for _, grade, _ in SKALA_NILAI:                       # loop luar: tiap grade
+    grade_ada = {m["grade"] for m in daftar_mhs}         
+    for _, grade, _ in SKALA_NILAI:                      
         if grade not in grade_ada:
             print(f"{grade:<3}| (kosong)")
             continue
         jumlah = 0
         batang = ""
-        for m in daftar_mhs:                              # loop dalam: cek tiap mahasiswa
+        for m in daftar_mhs:                              
             if m["grade"] == grade:
                 jumlah += 1
                 batang += "█"
