@@ -63,3 +63,5 @@ Nilai akhir dihitung berdasarkan bobot:
 | 2 | Putri Keumalahayati Tanjung | 261712071 |
 | 3 | Muhammad Fauzan Al Hafizh | 261712081 |
 | 4 | Hany Yuwandira Br Purba | 261712086 |
+| 5 | Rizqi | 2617120 |
+
