@@ -41,7 +41,11 @@ Nilai akhir dihitung berdasarkan bobot:
 └── README.md         # Dokumentasi proyek
 ```
 
+<<<<<<< HEAD
 ## Cara Menjalankannya
+=======
+## Cara Menjalankan
+>>>>>>> 2926c92c64905ac09d61e8a35f1bd5ea9c67308b
 
 1. Pastikan **Python 3** sudah terinstal di komputer.
 2. Buka terminal / command prompt.
