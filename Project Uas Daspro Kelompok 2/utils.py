@@ -83,3 +83,4 @@ def input_nim_baru():
             print("  [!] NIM sudah terdaftar.")
         else:
             return nim
+            
