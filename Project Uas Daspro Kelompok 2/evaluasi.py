@@ -128,4 +128,4 @@ def menu_evaluasi_kelas():
         print("  Capaian kelas BAIK, tetap perlu pendampingan mahasiswa berisiko.")
     else:
         print("  Capaian kelas PERLU DITINGKATKAN. Evaluasi metode pengajaran.")
-    print("  Evaluasi ini mendukung SDG 4: Pendidikan Berkualitas (monitoring hasil belajar).")
+    print("  Evaluasi ini mendukung SDGs 4: Pendidikan Berkualitas (monitoring hasil belajar).")

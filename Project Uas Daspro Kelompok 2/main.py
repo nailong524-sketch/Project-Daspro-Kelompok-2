@@ -1,7 +1,7 @@
 # Modul 8: Menu Utama dan Program Utama
 # """
 # =====================================================================
-#  SISTEM MANAJEMEN NILAI DAN EVALUASI AKADEMIK MAHASISWA  (SDG 4)
+#  SISTEM MANAJEMEN NILAI DAN EVALUASI AKADEMIK MAHASISWA  (SDGs 4)
 #  Kelas : KOM B2
 # =====================================================================
 # """
@@ -21,7 +21,7 @@ from evaluasi import menu_evaluasi_individu, menu_evaluasi_kelas
 def tampil_menu():
     garis()
     print("SISTEM MANAJEMEN NILAI & EVALUASI AKADEMIK MAHASISWA".center(96))
-    print(f"SDG 4 - Pendidikan Berkualitas | Kelas {config.KELAS}".center(96))
+    print(f"SDGs 4 - Pendidikan Berkualitas | Kelas {config.KELAS}".center(96))
     garis()
     print(" 1. Tampilkan semua data nilai")
     print(" 2. Cari mahasiswa (nama / NIM)")

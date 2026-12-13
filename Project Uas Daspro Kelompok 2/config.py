@@ -1,7 +1,7 @@
-# Modul 1: Variabel, Konstanta, dan Data Awal Mahasiswa (SDG 4)
+# Modul 1: Variabel, Konstanta, dan Data Awal Mahasiswa (SDGs 4)
 # """
 # =====================================================================
-#  SISTEM MANAJEMEN NILAI DAN EVALUASI AKADEMIK MAHASISWA  (SDG 4)
+#  SISTEM MANAJEMEN NILAI DAN EVALUASI AKADEMIK MAHASISWA  (SDGs 4)
 #  Kelas : KOM B2
 # =====================================================================
 # """
