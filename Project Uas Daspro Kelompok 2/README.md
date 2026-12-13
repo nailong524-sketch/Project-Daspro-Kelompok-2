@@ -1,10 +1,10 @@
-# Sistem Manajemen Nilai dan Evaluasi Akademik Mahasiswa (SDG 4)
+# Sistem Manajemen Nilai dan Evaluasi Akademik Mahasiswa (SDGs 4)
 ## Mata Kuliah
 **Dasar Dasar Pemrograman**
 
 ## Penjelasan
 
-Program ini adalah **Sistem Manajemen Nilai dan Evaluasi Akademik Mahasiswa** berbasis Python yang dirancang untuk mendukung **SDG 4 — Pendidikan Berkualitas**. Sistem ini membantu dosen dan pengelola akademik dalam mengelola, memantau, dan mengevaluasi hasil belajar mahasiswa di kelas **KOM B2** secara efisien.
+Program ini adalah **Sistem Manajemen Nilai dan Evaluasi Akademik Mahasiswa** berbasis Python yang dirancang untuk mendukung **SDGs 4 — Pendidikan Berkualitas**. Sistem ini membantu dosen dan pengelola akademik dalam mengelola, memantau, dan mengevaluasi hasil belajar mahasiswa di kelas **KOM B2** secara efisien.
 
 Aplikasi berjalan di terminal (CLI) dan menyediakan menu interaktif untuk melakukan berbagai operasi mulai dari pencatatan nilai, perhitungan otomatis nilai akhir dan IPK, hingga evaluasi akademik individu maupun kelas secara menyeluruh.
 
@@ -13,7 +13,7 @@ Nilai akhir dihitung berdasarkan bobot:
 - **UTS**: 35%
 - **UAS**: 35%
 
-## Fitur-Fitur
+## Fitur Yang Tersedia
 
 1. **Tampilkan Semua Data Nilai** — Menampilkan seluruh data mahasiswa dalam format tabel lengkap (NIM, Nama, Nilai Tugas/UTS/UAS, Nilai Akhir, Grade, Status, Mutu, dan IPK).
 2. **Cari Mahasiswa** — Pencarian berdasarkan nama atau NIM dengan informasi tambahan seperti inisial, angkatan, dan nomor urut.
@@ -43,7 +43,7 @@ Nilai akhir dihitung berdasarkan bobot:
 
 ## Cara Menjalankan
 
-1. Pastikan **Python 3** sudah terinstal di komputer.
+1. Pastikan **Python** sudah terinstal di komputer.
 2. Buka terminal / command prompt.
 3. Navigasi ke folder proyek:
    ```
@@ -63,5 +63,4 @@ Nilai akhir dihitung berdasarkan bobot:
 | 2 | Putri Keumalahayati Tanjung | 261712071 |
 | 3 | Muhammad Fauzan Al Hafizh | 261712081 |
 | 4 | Hany Yuwandira Br Purba | 261712086 |
-
-
+| 5 | Rizqi Arihtasada Kudadiri | 261712085 |
