@@ -1,10 +1,10 @@
-# Sistem Manajemen Nilai dan Evaluasi Akademik Mahasiswa (SDG 4)
+# Sistem Manajemen Nilai dan Evaluasi Akademik Mahasiswa (SDGs 4)
 ## Mata Kuliah
 **Dasar Dasar Pemrograman**
 
 ## Penjelasan
 
-Program ini adalah **Sistem Manajemen Nilai dan Evaluasi Akademik Mahasiswa** berbasis Python yang dirancang untuk mendukung **SDG 4 — Pendidikan Berkualitas**. Sistem ini membantu dosen dan pengelola akademik dalam mengelola, memantau, dan mengevaluasi hasil belajar mahasiswa di kelas **KOM B2** secara efisien.
+Program ini adalah **Sistem Manajemen Nilai dan Evaluasi Akademik Mahasiswa** berbasis Python yang dirancang untuk mendukung **SDGs 4 — Pendidikan Berkualitas**. Sistem ini membantu dosen dan pengelola akademik dalam mengelola, memantau, dan mengevaluasi hasil belajar mahasiswa di kelas **KOM B2** secara efisien.
 
 Aplikasi berjalan di terminal (CLI) dan menyediakan menu interaktif untuk melakukan berbagai operasi mulai dari pencatatan nilai, perhitungan otomatis nilai akhir dan IPK, hingga evaluasi akademik individu maupun kelas secara menyeluruh.
 
@@ -63,5 +63,5 @@ Nilai akhir dihitung berdasarkan bobot:
 | 2 | Putri Keumalahayati Tanjung | 261712071 |
 | 3 | Muhammad Fauzan Al Hafizh | 261712081 |
 | 4 | Hany Yuwandira Br Purba | 261712086 |
-
+| 5 | Rizqi Arihtasada Kudadiri | 261712085 |
 
