@@ -1,4 +1,4 @@
-# Modul 2: Fungsi Bantuan Tampilan, Manipulasi String, dan Validasi Input
+# Modul 2: Tampilan, Manipulasi String, dan Validasi Input
 
 import os
 
