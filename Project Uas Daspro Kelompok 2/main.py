@@ -7,7 +7,7 @@
 # """
 
 import config
-from utils import garis, jeda
+from utils import bersihkan_layar, garis, jeda
 from perhitungan import muat_data_awal
 from tampilan import menu_tampil_semua, menu_cari
 from crud import menu_tambah, menu_ubah, menu_hapus
@@ -55,8 +55,10 @@ def main():
         if pilihan == "0":
             config.aplikasi_aktif = False
         elif pilihan in aksi:
+            bersihkan_layar()
             aksi[pilihan]()
             jeda()
+            bersihkan_layar()
         else:
             print("[!] Pilihan tidak valid.")
     print(f"\nTerima kasih! Total perubahan data pada sesi ini: {config.jumlah_perubahan}")

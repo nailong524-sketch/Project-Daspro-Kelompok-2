@@ -1,6 +1,13 @@
 # Modul 2: Fungsi Bantuan Tampilan, Manipulasi String, dan Validasi Input
 
+import os
+
 from config import NILAI_MAKS, daftar_mhs
+
+
+def bersihkan_layar():
+    """Membersihkan layar terminal."""
+    os.system('cls' if os.name == 'nt' else 'clear')
 
 
 def garis(panjang=96, simbol="="):
@@ -50,6 +57,7 @@ def cari_nama(kata_kunci):
         if m["nama"].lower().find(kata_kunci) != -1 or m["nim"].startswith(kata_kunci):
             hasil.append(m)
     return hasil
+
 
 
 def input_nilai(label):
