@@ -1,8 +1,5 @@
 # Modul 6: Ranking dan Statistik Kelas
 
-# ---------------------------------------------------------------
-# 8. RANKING & STATISTIK
-# ---------------------------------------------------------------
 from config import SKALA_NILAI, daftar_mhs
 from utils import garis, judul, potong_nama
 
@@ -73,7 +70,6 @@ def menu_statistik():
 
 
 def menu_distribusi():
-    # """Distribusi grade dengan grafik batang teks (NESTED LOOP)."""
     judul("Distribusi Grade")
     grade_ada = {m["grade"] for m in daftar_mhs}         
     for _, grade, _ in SKALA_NILAI:                      

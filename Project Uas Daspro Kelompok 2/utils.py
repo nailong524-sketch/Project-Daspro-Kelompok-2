@@ -1,8 +1,5 @@
 # Modul 2: Fungsi Bantuan Tampilan, Manipulasi String, dan Validasi Input
 
-# ---------------------------------------------------------------
-# 2. FUNGSI BANTUAN TAMPILAN (parameter default & return value)
-# ---------------------------------------------------------------
 from config import NILAI_MAKS, daftar_mhs
 
 
@@ -23,9 +20,7 @@ def jeda():
     input("\nTekan ENTER untuk kembali ke menu...")
 
 
-# ---------------------------------------------------------------
-# 4. STRING MANIPULATION
-# ---------------------------------------------------------------
+
 def info_nim(nim):
     """Slicing & indexing pada string NIM."""
     angkatan = "20" + nim[0:2]         
@@ -57,9 +52,6 @@ def cari_nama(kata_kunci):
     return hasil
 
 
-# ---------------------------------------------------------------
-# 5. INPUT DENGAN VALIDASI (loop while, try-except)
-# ---------------------------------------------------------------
 def input_nilai(label):
     """Meminta nilai 0-100 sampai input valid (loop while)."""
     while True:

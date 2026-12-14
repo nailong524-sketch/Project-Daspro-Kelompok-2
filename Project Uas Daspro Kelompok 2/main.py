@@ -15,9 +15,6 @@ from statistik import menu_ranking, menu_statistik, menu_distribusi
 from evaluasi import menu_evaluasi_individu, menu_evaluasi_kelas
 
 
-# ---------------------------------------------------------------
-# 10. MENU UTAMA
-# ---------------------------------------------------------------
 def tampil_menu():
     garis()
     print("SISTEM MANAJEMEN NILAI & EVALUASI AKADEMIK MAHASISWA".center(96))

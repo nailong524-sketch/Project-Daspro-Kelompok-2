@@ -1,8 +1,6 @@
 # Modul 3: Fungsi Perhitungan Nilai Mahasiswa
 
-# ---------------------------------------------------------------
-# 3. FUNGSI PERHITUNGAN (operator aritmatika, return value)
-# ---------------------------------------------------------------
+
 from config import (BOBOT_TUGAS, BOBOT_UTS, BOBOT_UAS, SKALA_NILAI,
                     SKS_DEFAULT, DATA_AWAL, daftar_mhs, set_nim)
 

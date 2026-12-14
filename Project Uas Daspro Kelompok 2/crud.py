@@ -1,13 +1,9 @@
 # Modul 5: Tambah, Ubah, dan Hapus Data Mahasiswa
 
-# ---------------------------------------------------------------
-# 7. TAMBAH / UBAH / HAPUS DATA
-# ---------------------------------------------------------------
 import config
 from config import NILAI_MAKS, daftar_mhs, set_nim
 from utils import judul, input_nilai, input_nim_baru
 from perhitungan import buat_mahasiswa, hitung_ulang
-
 
 def menu_tambah():
     judul("Tambah Mahasiswa")

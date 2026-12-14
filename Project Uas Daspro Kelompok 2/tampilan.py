@@ -1,8 +1,5 @@
 # Modul 4: Tampilan Data Mahasiswa
 
-# ---------------------------------------------------------------
-# 6. TAMPILAN DATA
-# ---------------------------------------------------------------
 from config import KELAS, daftar_mhs
 from utils import garis, judul, potong_nama, cari_nama, info_nim, inisial
 

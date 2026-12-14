@@ -1,8 +1,5 @@
 # Modul 7: Evaluasi Akademik Individu dan Kelas
 
-# ---------------------------------------------------------------
-# 9. EVALUASI AKADEMIK
-# ---------------------------------------------------------------
 from config import KELAS, daftar_mhs
 from utils import judul, inisial
 from statistik import hitung_statistik
@@ -85,23 +82,23 @@ def menu_evaluasi_kelas():
         print("Belum ada data.")
         return
 
-    # 1. Ringkasan
+    
     print(f"Rata-rata nilai akhir : {s['rata_akhir']:.2f}")
     print(f"IPK rata-rata kelas   : {s['ipk_kelas']:.2f}")
     print(f"Tingkat kelulusan     : {s['persen_lulus']:.1f}% ({s['lulus']}/{s['jumlah']})")
 
-    # 2. Komponen terlemah satu kelas
+    
     rata = {"Tugas": s["rata_tugas"], "UTS": s["rata_uts"], "UAS": s["rata_uas"]}
     lemah = min(rata, key=rata.get)
     print(f"Komponen terlemah     : {lemah} (rata-rata {rata[lemah]:.2f})")
 
-    # 3. Top 3 mahasiswa
+   
     print("\nTOP 3 MAHASISWA:")
     top3 = sorted(daftar_mhs, key=lambda m: m["nilai_akhir"], reverse=True)[:3]  # slicing list
     for i, m in enumerate(top3, start=1):
         print(f"  {i}. {m['nama']} - {m['nilai_akhir']:.2f} ({m['grade']})")
 
-    # 4. Mahasiswa perlu perhatian
+    
     print("\nPERLU PERHATIAN:")
     ada = False
     for m in daftar_mhs:
@@ -114,13 +111,13 @@ def menu_evaluasi_kelas():
     if not ada:
         print("  Tidak ada. Semua mahasiswa aman.")
 
-    # 5. Mahasiswa dengan tren menurun (UAS < UTS)
+    
     menurun = [m["nama"] for m in daftar_mhs if m["uas"] < m["uts"]]
     print(f"\nTREN MENURUN (UAS < UTS): {len(menurun)} mahasiswa")
     for nama in menurun:
         print(f"  - {nama}")
 
-    # 6. Kesimpulan
+    
     print("\nKESIMPULAN:")
     if s["rata_akhir"] >= 80 and s["persen_lulus"] >= 90:
         print("  Capaian kelas SANGAT BAIK. Mutu pembelajaran sudah tinggi.")

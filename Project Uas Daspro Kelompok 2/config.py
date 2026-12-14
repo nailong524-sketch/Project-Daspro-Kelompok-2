@@ -6,9 +6,6 @@
 # =====================================================================
 # """
 
-# ---------------------------------------------------------------
-# 1. VARIABEL & TIPE DATA (variabel global / konstanta)
-# ---------------------------------------------------------------
 KELAS = "KOM B2"                 
 SKS_DEFAULT = 3                  
 BOBOT_TUGAS = 0.30               
@@ -17,10 +14,8 @@ BOBOT_UAS = 0.35
 NILAI_MAKS = 100                 
 aplikasi_aktif = True            
 
-# Variabel 
 jumlah_perubahan = 0
 
-# TUPLE: skala penilaian (batas minimal, grade, bobot mutu) 
 SKALA_NILAI = (
     (85, "A", 4.0),
     (75, "B+", 3.5),
@@ -30,7 +25,6 @@ SKALA_NILAI = (
     (0, "D", 1.0),
 )
 
-# TUPLE: data awal mahasiswa (NIM, Nama, Tugas, UTS, UAS)
 DATA_AWAL = (
     ("261712069", "Ahmad Fikri Azzufar", 85, 84, 87),
     ("261712070", "Hendrikson Sinaga", 78, 72, 75),
